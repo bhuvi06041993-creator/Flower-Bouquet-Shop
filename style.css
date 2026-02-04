@@ -1,0 +1,435 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+/* Common style */
+a {
+    text-decoration: none;
+}
+
+/* Heading section */
+header {
+    padding: 20px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: aliceblue;
+    width: 100%;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    z-index: 3;
+}
+
+header h1 {
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+header nav {
+    display: flex;
+    gap: 25px;
+    letter-spacing: 1px;
+    font-size: 20px;
+}
+
+header nav a {
+    color: black;
+    font-weight: 500;
+}
+header nav a:hover {
+    color: red;
+}
+
+header img {
+    width: 40px;
+}
+header a{
+    color: black;
+    font-weight: 500;
+    font-size: 20px;
+}
+header a:hover{
+    color: red;
+}
+
+/* Mediaquery for heading section */
+@media (max-width:780px) {
+    header nav {
+        display: none;
+    }
+}
+
+/* Banner section */
+.banner {
+    background-color: antiquewhite;
+    padding: 30px 0px;
+    margin-top: 100px;
+}
+
+.banner-wrapper {
+    display: flex;
+}
+
+.left {
+    width: 50%;
+}
+
+.left h1 {
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.left h2 {
+    color: rgb(221, 11, 134);
+}
+
+.left p {
+    text-align: justify;
+    margin-right: 30px;
+    font-weight: 500;
+    font-size: 20px;
+}
+
+.left button {
+    padding: 15px;
+    font-weight: 500;
+    background-color: black;
+    color: wheat;
+    border-radius: 15px;
+}
+
+.left button:hover {
+    color: black;
+    background-color: rgb(214, 16, 181);
+
+}
+.right {
+    width: 50%;
+}
+
+.right img {
+    width: 100%;
+    border-radius: 50px;
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+}
+
+/* Mediaquery for banner section */
+@media (max-width:990px) {
+    .banner-wrapper .right img {
+        width: 100%;
+        height: 450px;
+    }
+
+    .banner-wrapper .left p {
+        font-size: 18px;
+    }
+}
+
+@media (max-width:760px) {
+    .banner-wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .banner-wrapper>div {
+        width: 100%;
+    }
+}
+
+
+@media (max-width:770px) {
+    .banner-wrapper right img {
+        width: 100%;
+    }
+}
+
+/* Flower section */
+.Flower {
+    background-color: rgb(243, 188, 196);
+    padding: 30px 0px;
+}
+
+.Flower .About {
+    display: flex;
+    gap: 15px;
+    letter-spacing: 2px;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.Flower .row video {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+
+.Flower .row h2 {
+    font-weight: 600;
+}
+
+.Flower .row p {
+    margin-top: 20px;
+    font-size: 20px;
+    text-align: justify;
+    font-weight: 500;
+}
+
+.Flower .row button {
+    margin-top: 20px;
+    padding: 15px;
+    font-weight: 500;
+    background-color: black;
+    color: wheat;
+    border-radius: 15px;
+}
+
+.Flower .row button:hover {
+    color: black;
+    background-color: rgb(214, 16, 181);
+}
+
+/* Media query for Flower section */
+@media (max-width:760px) {
+    .Flower .row>div {
+        padding: 20px 0px;
+    }
+
+}
+
+@media (max-width:600px) {
+    .Flower .row {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 15px 0px;
+    }
+
+}
+
+/* Product section */
+.Products {
+    background-color: rgb(248, 207, 124);
+    padding: 30px 0px;
+        }
+
+.Products .Latest {
+    display: flex;
+    gap: 15px;
+    letter-spacing: 2px;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+.Products .row .card img {
+    width: 100%;
+    border-radius: 25px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+}
+.Products .row .card:hover{
+    background-color:rgb(62, 241, 122);
+}
+
+.Products .row h5 {
+    font-size: 25px;
+    margin-left: 100px;
+}
+
+.Products .row p {
+    font-size: 25px;
+    font-weight: 600;
+    margin-left: 130px;
+    color: red;
+}
+
+.Products .row a {
+    font-size: 20px;
+    font-weight: 500;
+    margin-left: 100px;
+}
+
+.Products .row a:hover {
+    color: black;
+    background-color: crimson;
+}
+
+/* Media query for Product section */
+
+@media (max-width:990px) {
+    .Products .row h5 {
+        font-size: 20px;
+        margin-left: 60px;
+    }
+
+    .Products .row p {
+        font-size: 20px;
+        font-weight: 400;
+        margin-left: 80px;
+    }
+
+    .Products .row a {
+        font-size: 15px;
+        font-weight: 400;
+        margin-left: 60px;
+    }
+}
+
+@media (max-width:770px) {
+    .Products .row h5 {
+        font-size: 25px;
+        margin-left: 120px;
+    }
+
+    .Products .row p {
+        font-size: 25px;
+        font-weight: 600;
+        margin-left: 150px;
+    }
+
+    .Products .row a {
+        font-size: 20px;
+        font-weight: 500;
+        margin-left: 120px;
+    }
+
+    .Products .row .card {
+        margin-top: 20px;
+
+    }
+}
+
+@media (max-width:425px) {
+    .Products .row h5 {
+        font-size: 20px;
+        margin-left: 60px;
+    }
+
+    .Products .row p {
+        font-size: 20px;
+        font-weight: 400;
+        margin-left: 80px;
+    }
+
+    .Products .row a {
+        font-size: 15px;
+        font-weight: 400;
+        margin-left: 60px;
+    }
+}
+
+/* Review Section */
+.Review {
+    background-color: khaki;
+    padding: 30px 0px;
+}
+
+.Review h1 {
+    display: flex;
+    letter-spacing: 1px;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+.Review .row img{
+    width: 100%;
+}
+/* Contact Section */
+.Contact{
+    background-color:rgb(238, 238, 123);
+    padding: 30px 0px;
+}
+.Contact h1{
+    display: flex;
+    gap: 15px;
+    letter-spacing: 2px;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+.Contact .row .left{
+    display: flex;
+    gap: 15px;
+    font-size: 17px;
+    font-weight: 500;
+    margin: 12px 0px;
+}
+.Contact .row label{
+    width: 30%;
+}
+.Contact .row input{
+    width: 70%;
+}
+.Contact .row button{
+    margin-top: 20px;
+    padding: 15px;
+    font-weight: 500;
+    background-color: black;
+    color: wheat;
+    border-radius: 15px;
+    
+}
+
+.Contact .row button:hover {
+    color: black;
+    background-color: rgb(214, 16, 181);
+}
+
+.Contact .row img{
+    width: 70%;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+}
+/* Media query for Contact Section */
+@media (max-width:770px) {
+    .Contact .row{
+        display: flex;
+        gap: 20px;
+        align-items: center;
+    }    
+}
+@media (max-width:580px) {
+    .Contact .row{
+        margin-left: 80px;
+    } 
+}
+/* Footer section */
+Footer{
+    background-color: oldlace;
+    padding: 30px 0px;
+}
+footer .row h1{
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+footer .row nav{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-size: 18px;
+    font-weight: 500;
+    color: blue;
+}
+footer .row nav a:hover{
+    color: red;
+}
+/* Media query for Footer Section */
+@media (max-width:575px) {
+    footer .row>div{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+    footer .row>div h1{
+       margin-top: 20px;
+       font-size: 35px;
+    }
+    footer .row>div a{
+        font-size: 20px;
+    }
+    
+}

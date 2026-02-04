@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Style page -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <!-- Header section -->
+    <header>
+        <h1>Flower</h1>
+        <nav>
+            <a href="">Home</a>
+            <a href="#About">About</a>
+            <a href="#Products">Products</a>
+            <a href="#Review">Review</a>
+            <a href="#Contact">Contact</a>
+        </nav>
+        <div>
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQMAAADCCAMAAAB6zFdcAAAAY1BMVEX///8AAAC/v7+Xl5f4+Pj8/Pzu7u7Nzc2pqanc3Nzy8vLX19c3NzdCQkJra2slJSXHx8e1tbWCgoItLS3o6OidnZ1JSUmQkJB+fn5dXV1jY2MPDw+vr69SUlIgICBxcXGJiYl9oTp2AAACzUlEQVR4nO3b2XbiMAyAYZuEJRDKDm3p9v5POQQYmIYsiuPBKPzftc7B0gmxsYQxAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8gf5gOIqiaLNIxpVx42SxOcSNhoP+nVZ2L5Nlai+2u0lZ2G57DUuXZWEa9aY2J+0VhaX5sGlRmEbJNp9aZjXMhQ1XRWHbJMiaPRsVpZZZ/gpbloWNAq3bo9ey3A5P+vWt17/5tly9Bly9F9/luR2KEJ+j4ooSWPsdNIPWSp/wk7dz2Ft12LLyMx7cojo3a6Nj2K4ubBE4jxbWdblZu5aH6fRSn9yLPEylpD43axNpmE7vkuR29W+DzHvoZNwIvuYHqbk5IRfS+Ub4EOVmB7Kwj9DpOBG86jI/sjCVb8V4JktO9lWws7j+Ix/OWJab3Qvjqq9eHpNoy2tA4+4491yDeeiEHFADY4aea5C/d9JAdkSS03hIku4LUhr3hb5w4xdKVbYbKq/RGtN5odbzWgOdnYZYegKU2Gs8KpvaC9VGtF6r+twZNO4KR5G3EkShU3FX2TppYBo6kRZ8nRU1nhEv/OyPOvfFi9pOk4DiLtNJ+ydB+VOQEV4vl9J5oZxTOoQh0oERjEybInSkBMZsnEuwCb10f1wPjIqPh7dEfdUbu9DL9svlN6TW34qlmhehcyVofrWm8/KshrAPfaayz1xPNJdypnTupN6nuASfoZf6/0iL0OESmH7hCPuNrcp+ipSo+aSzpSQX1xchVdpKkIsL/6rxj1XnS2DM+KuyBF9qOwlNDKoG1maD0Mu7j6qpzCcpgTHrsm7sXnUjoZmyuT2N83fOJoUl6NJ/OgWKivBkJSga3dM4fNdSfoZT4wxma3NK8LsV2YGmoptrU1p9a9nd335sJ/qqrk6tyM40Fd1krcgONRXdRN1qKrp52h0BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAICjP+XJGcuW+cWFAAAAAElFTkSuQmCC"
+                alt="">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf1KUHGYJXKp9lTNoHPB2lFHBZFKY2XGdXNQ2PS1Ki3Q&s"
+                alt="">
+            <img src="data:image/png;base64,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"
+                alt="">
+        </div>
+        <a href="./page1.html">LOGIN</a>
+
+    </header>
+    <!-- Banner section -->
+    <section class="banner">
+        <div class="container">
+            <div class="banner-wrapper">
+                <div class="left">
+                    <h1>Fresh Flowers</h1>
+                    <h2>Natural & Beautiful Flowers</h2>
+                    <p>Natural flowers are rich in bioactive compounds (vitamins, antioxidants), offer beauty and
+                        fragrance for well-being (reducing stress), and serve as powerful visual symbols in art, design,
+                        and culture, with content ranging from botanical structures (pollen, spores) and diverse types
+                        (roses, lilies, orchids) to their therapeutic uses and symbolic meanings (love, longevity).
+                        Flowers, also known as blossoms and blooms, are the reproductive structures of flowering plants.
+                        Typically, they are structured in four circular levels around the end of a stalk. </p>
+                    <button>Shop Now</button>
+                </div>
+                <div class="right">
+                    <img src="./img5.jfif" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flower section -->
+    <section class="Flower">
+        <div class="container">
+            <div class="About" id="About">
+                <h1>About</h1>
+                <h1>Us</h1>
+            </div>
+            <div class="row">
+                <div class="col-md-6">
+                    <video src="./WhatsApp Video 2025-12-29 at 7.36.01 PM.mp4" loop autoplay muted></video>
+                </div>
+                <div class="col-md-6">
+                    <h2>Why Choose Us</h2>
+                    <p>Flowers are the beautiful, often colorful reproductive structures of plants, crucial for creating
+                        seeds, with key parts like petals (attract pollinators), stamens (male pollen producers), and
+                        pistils (female seed producers). Beyond beauty, they provide food, medicine, relieve stress, and
+                        symbolize emotions, playing vital ecological roles in pollination and food chains, from tiny
+                        blooms to giant ones like Rafflesia. </p>
+                    <button>Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--Product Section  -->
+    <section class="Products" id="Products">
+        <div class="container">
+            <div class="Latest">
+                <h1>Latest </h1>
+                <h1>Products</h1>
+            </div>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card" style="">
+                        <img src="./png.png" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Flower bouquet</h5>
+                            <p class="card-text">$15.99</p>
+                            <a href="#" class="btn btn-primary">Add To Cart</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card" style="">
+                        <img src="./png1.png" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Flower pot</h5>
+                            <p class="card-text">$14.99</p>
+                            <a href="#" class="btn btn-primary">Add To Cart</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card" style="">
+                        <img src="./download8.png" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Wedding bouquet</h5>
+                            <p class="card-text">$16.99</p>
+                            <a href="#" class="btn btn-primary">Add To Cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Review Section -->
+    <section class="Review" id="Review">
+        <div class="container">
+            <h1>Customer's Review</h1>
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="./Testimonials card (1).png" alt="">
+                </div>
+                <div class="col-md-4">
+                    <img src="./Testimonials card (2).png" alt="">
+                </div>
+                <div class="col-md-4">
+                    <img src="./Testimonials card (1).png" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contact section -->
+    <section class="Contact" id="Contact">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <div class="row">
+                <div class="   col-md-6">
+                    <div class="left">
+                        <label>Name</label>
+                        <input type="text">
+                    </div>
+                    <div class="left">
+                        <label>E-mail</label>
+                        <input type="text">
+                    </div>
+                    <div class="left">
+                        <label>Number</label>
+                        <input type="text">
+                    </div>
+                    <div class="left">
+                        <label>Message</label>
+                        <input type="text">
+                    </div>
+                    <button>Send Messages</button>
+                </div>
+                <div class="col-md-6">
+                    <img src="./contact.jfif" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer section -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 col-sm-6">
+                    <h1>Quick Links</h1>
+                    <nav>
+                        <a href="">Home</a>
+                        <a href="#About">About</a>
+                        <a href="#Products">Products</a>
+                        <a href="#Review">Review</a>
+                        <a href="#Contact">Contact</a>
+                    </nav>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <h1>Extra Links</h1>
+                    <nav>
+                        <a href="">My Account</a>
+                        <a href="">My Order</a>
+                        <a href="">My Favorite</a>
+                    </nav>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <h1>Locations</h1>
+                    <nav>
+                        <a href="">India</a>
+                        <a href="">USA</a>
+                        <a href="">Japan</a>
+                        <a href="">France</a>
+                    </nav>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <h1>Contact Info</h1>
+                    <nav>
+                        <a href="">+123-456-7890</a>
+                        <a href="">Flowers@gmail.com</a>
+                        <a href="">Mumbai, India - 400104</a>
+                    </nav>
+
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap for js -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
